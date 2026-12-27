@@ -19,7 +19,7 @@ npx skills add marwanvx/first-click -g
 Or paste this to your AI agent:
 
 ```text
-Install the skill from https://github.com/marwanvx/first-click for me, then tell me how to use it.
+Install the skill from https://github.com/marwanvx/first-click and tell me how to use it.
 ```
 
 ## Use it
@@ -54,10 +54,10 @@ No `/` commands in your agent? Say it in words: *"use the first-click skill to s
 ```text
 First click right: 14 of 20
 
-Wish                  They clicked   Why                             Fix
-Download an invoice   Workspace      "Manage" doesn't say invoices   Manage → Billing and invoices
-Cancel my plan        Settings       Buried under Billing > More     Move it up to Billing
-Invite a teammate     Help           No item mentions people         Workspace → Team
+Wish                 They clicked  Why                       Fix
+Download an invoice  Workspace     "Manage" is too vague     Manage → Billing and invoices
+Cancel my plan       Settings      Hidden in Billing > More  Move it up to Billing
+Invite a teammate    Help          No item mentions people   Workspace → Team
 
 Fix these three first.
 ```
